@@ -1,0 +1,20 @@
+# Emulator
+## Install
+- [Download](https://www.eclipse.org/kura/downloads.php) User Workspace
+- Copy `org.eclipse.kura.emulator` into your workspace root (you can add it into .gitignore)
+- Copy `target-definition` into your workspace root (you can add it into .gitignore)
+- Import Emulator into Eclipse
+- Import `target-definition` into Eclipse
+- open `target-definition` -> `kura-equinox_X.target` 
+- click `Set Target Platform` in the top left corner (If the file contains errors you need to change the Locations in the Locations section)
+- Import this !!Link run configuration into Eclipse: File -> Import -> Run/Debug -> Launch Configurations
+
+## Start and Kura Configuration
+- Run the run configuration
+- Open a web browser and go to `localhost:8080`
+- User: admin, Password: admin
+- Open Cloud Services -> MqttDataTransport
+- Edit the broker-url: e.g.: `tcp://iot.eclipse.org:1883/`
+- Click on Apply
+- Click on Connect
+- The subscriber will now listen to if something is published
