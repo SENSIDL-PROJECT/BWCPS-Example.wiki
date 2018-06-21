@@ -17,5 +17,7 @@
 - Edit the broker-url: e.g.: `tcp://iot.eclipse.org:1883/`
 - Click on Apply
 - Click on Connect
-<a href="img/kura_cloudservice_config.png"><img src="img/kura_cloudservice_config.png" width="460" alt="Configuration of Cloud Service"></a> <a href="img/kura_cloudservice_config.png"><img src="img/kura_cloudservice_config.png" height="320" alt="Configuration of Cloud Service"></a>
+
+
+<a href="img/kura_cloudservice_config.png"><img src="img/kura_cloudservice_config.png" width="460" alt="Configuration of Cloud Service"></a> 
 - The subscriber will now listen to if something is published
