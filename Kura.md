@@ -7,6 +7,7 @@
 - Import `target-definition` into Eclipse
 - open `target-definition` -> `kura-equinox_X.target` 
 - click `Set Target Platform` in the top left corner (If the file contains errors you need to change the Locations in the Locations section)
+    - if the projects still contain errors try to rebuild the projects using their `.bnd` file
 - Use the OSGi Launch configuration: `Kura_Emulator_Linux.launch`
     - If you want to run the emulator with the subscriber bundles see below before starting the emulator
 
