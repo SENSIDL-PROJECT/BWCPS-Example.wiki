@@ -1,4 +1,5 @@
 # Tutorial 
+- What is [Bnd](https://bnd.bndtools.org/)
 - Before starting the tutorial you need to create a BndTools workspace
     - New -> Other -> Bndtools -> Bnd OSGi Workspace
     - Select the `bndtools/workspace` template
