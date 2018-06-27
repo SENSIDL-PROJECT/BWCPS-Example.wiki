@@ -2,7 +2,7 @@
 - install [Eclipse Modelling Tools](http://www.eclipse.org/downloads/packages/eclipse-modeling-tools/oxygen3a)
 - install Plugin [SensIDL](https://github.com/SENSIDL-PROJECT/SensIDL/wiki/Download)
 - install Plugin [BndTools](http://bndtools.org/installation.html)
-- import [BWCPS-project](http://se-sequoia07.fzi.de:3000/BWCPS/BWCPS-Example)
+- import [BWCPS-project](http://se-sequoia07.fzi.de:3000/BWCPS/BWCPS-Example) into Eclipse
 - install Kura or use the [emulator](http://se-sequoia07.fzi.de:3000/BWCPS/BWCPS-Example/wiki/Kura#emulator)
 
 # Run
