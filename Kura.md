@@ -21,3 +21,10 @@
 
 <a href="img/kura_cloudservice_config.png"><img src="img/kura_cloudservice_config.png" width="460" alt="Configuration of Cloud Service"></a> 
 - The subscriber will now listen to if something is published
+
+## Import Bundles To Kura
+### Import to target-definition (If Emulator is used)
+- open target-definition project and `kura-equinox_X.target`
+- click `Add... -> Directory` and select the folder containing the extracted jars
+- click `Reload Target Platform` in the top right corner
+- run the emulator
