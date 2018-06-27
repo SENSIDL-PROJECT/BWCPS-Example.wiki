@@ -29,7 +29,9 @@
 - click `Add... -> Directory` and select the folder containing the extracted jars
 - click `Reload Target Platform` in the top right corner
 - modify `launch configuration`
+- 
 <a href="img/launch_config.png"><img src="img/launch_config.png" width="460" alt="Launch Configuration"></a> 
+
 - uncheck `org.eclipse.equinox.ds`
 - check all `de.fzi.bwcps.example.*` bundles
 - check `org.apache.felix.framework`
