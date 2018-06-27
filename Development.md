@@ -12,8 +12,7 @@
 - click `Run OSGi` in the top right corner
 - now the published messages should appear in the console
 
-### Export
-You can export the bundles as jars and run them on another Apache Felix Environment (e.g. on a board). After exporting (see below) you need to open the jar an extract the jar folder. The jars in the jar folder can be installed in another OSGi environment. 
+You can **export** the bundles as jars and run them on another Apache Felix Environment (e.g. on a board). After exporting (see below) you need to open the jar an extract the jar folder. The jars in the jar folder can be installed in another OSGi environment. Check [here](http://se-sequoia07.fzi.de:3000/BWCPS/BWCPS-Example/wiki/Apache-Felix) to see how to install and import the bundles into Apache Felix.
 - open `de.fzi.bwcps.example.publisher`
 - open `run.bndrun`
 - click `Export` in the top right corner
