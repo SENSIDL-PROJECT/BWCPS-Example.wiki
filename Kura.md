@@ -1,6 +1,7 @@
 # Emulator
 ## Install
-- [Download](https://www.eclipse.org/kura/downloads.php) User Workspace
+- [Download](https://www.eclipse.org/kura/downloads.php) User Workspace. 
+    - *Note: Version 3.1.1*
 - Copy `org.eclipse.kura.emulator` into your workspace root (you can add it into .gitignore)
 - Copy `target-definition` into your workspace root (you can add it into .gitignore)
 - Import Emulator into Eclipse
