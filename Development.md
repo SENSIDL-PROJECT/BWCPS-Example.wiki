@@ -26,3 +26,4 @@ You can **export** the bundles as jars and run them on another Apache Felix Envi
 - Open the jar and extract the jar folder
 - [import bundles into kura](http://se-sequoia07.fzi.de:3000/BWCPS/BWCPS-Example/wiki/Kura#import-bundles-to-kura) 
 - start Emulator
+*note: When the emulator is started and the subscriber will not receive any messages [check if Kura is set correctly in the web interface](http://se-sequoia07.fzi.de:3000/BWCPS/BWCPS-Example/wiki/Kura#start-and-kura-configuration)*
