@@ -12,6 +12,7 @@
 
 # Adding local jars
 - Open Window -> Perspective -> Open Perspective -> Other -> BndTools
+
 If the Repositories view will not open automatically:
 - Open Window -> Show View -> Other -> Repositories
 - Drag and Drop jars into Local folder.
