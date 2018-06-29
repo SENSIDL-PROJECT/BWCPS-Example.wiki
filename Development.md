@@ -6,7 +6,7 @@
 - install Kura or use the [emulator](http://se-sequoia07.fzi.de:3000/BWCPS/BWCPS-Example/wiki/Kura#emulator)
 
 # Run
-If the istallation is finished the publisher and subscriber can be started.
+If the installation is finished the publisher and subscriber can be started.
 ## Publisher
 - open `de.fzi.bwcps.example.publisher`
 - open `run.bndrun`
