@@ -10,7 +10,7 @@
 - click `Set Target Platform` in the top left corner (If the file contains errors you need to change the Locations in the Locations section)
     - if the projects still contain errors try to rebuild the projects using their `.bnd` file
 - Use the OSGi Launch configuration: `Kura_Emulator_Linux.launch`
-    - If you want to run the emulator with the subscriber bundles see below before starting the emulator
+    - If you want to run the emulator with the subscriber bundles see [[1]](http://se-sequoia07.fzi.de:3000/BWCPS/BWCPS-Example/wiki/Kura#import-to-target-definition-if-emulator-is-used) before starting the emulator
 
 ## Start and Kura Configuration
 - Run the `Kura_Emulator_Linux.launch` configuration
