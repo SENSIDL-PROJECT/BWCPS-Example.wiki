@@ -9,6 +9,6 @@ This wiki documents the ongoing development.
 This wiki documents informations about used technologies
 
 - [Apache Felix](http://se-sequoia07.fzi.de:3000/BWCPS/BWCPS-Example/wiki/Apache-Felix)
-- [BndTolls](http://se-sequoia07.fzi.de:3000/BWCPS/BWCPS-Example/wiki/BndTools)
+- [BndTools](http://se-sequoia07.fzi.de:3000/BWCPS/BWCPS-Example/wiki/BndTools)
 - [OSGi](http://se-sequoia07.fzi.de:3000/BWCPS/BWCPS-Example/wiki/OSGi)
 - [Kura](http://se-sequoia07.fzi.de:3000/BWCPS/BWCPS-Example/wiki/Kura)
