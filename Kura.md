@@ -13,7 +13,7 @@
     - If you want to run the emulator with the subscriber bundles see below before starting the emulator
 
 ## Start and Kura Configuration
-- Run the run configuration
+- Run the `Kura_Emulator_Linux.launch` configuration
 - Open a web browser and go to `localhost:8080`
 - User: admin, Password: admin
 - Open Cloud Services -> MqttDataTransport
