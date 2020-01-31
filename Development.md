@@ -2,8 +2,8 @@
 - install [Eclipse Modelling Tools](http://www.eclipse.org/downloads/packages/eclipse-modeling-tools/oxygen3a)
 - install Plugin [SensIDL](https://github.com/SENSIDL-PROJECT/SensIDL/wiki/Download)
 - install Plugin [BndTools](http://bndtools.org/installation.html)
-- import [BWCPS-project](http://se-sequoia07.fzi.de:3000/BWCPS/BWCPS-Example) via Git into Eclipse
-- install Kura or use the [emulator](http://se-sequoia07.fzi.de:3000/BWCPS/BWCPS-Example/wiki/Kura#emulator)
+- import [BWCPS-project](https://github.com/SENSIDL-PROJECT/BWCPS-Example) via Git into Eclipse
+- install Kura or use the [emulator](https://github.com/SENSIDL-PROJECT/BWCPS-Example/wiki/Kura#emulator)
 
 # Run
 If the installation is finished the publisher and subscriber can be started.
@@ -25,6 +25,6 @@ You can **export** the bundles as jars and run them on another Apache Felix Envi
 - select `Executable JAR`
 - Select where to export the jar
 - Open the jar and extract the jar folder
-- [import bundles into kura](http://se-sequoia07.fzi.de:3000/BWCPS/BWCPS-Example/wiki/Kura#import-bundles-to-kura) 
+- [import bundles into kura](https://github.com/SENSIDL-PROJECT/BWCPS-Example/wiki/Kura#import-bundles-to-kura) 
 - start Emulator
-*note: When the emulator is started and the subscriber will not receive any messages [check if Kura is set correctly in the web interface](http://se-sequoia07.fzi.de:3000/BWCPS/BWCPS-Example/wiki/Kura#start-and-kura-configuration)*
+*note: When the emulator is started and the subscriber will not receive any messages [check if Kura is set correctly in the web interface](https://github.com/SENSIDL-PROJECT/BWCPS-Example/wiki/Kura#start-and-kura-configuration)*
